@@ -15,8 +15,9 @@ A fault-tolerant distributed banking transfer CLI built on a **3-node CockroachD
   - **Idempotent Writes:** Client-generated UUIDs + `ON CONFLICT DO NOTHING` prevent duplicate transfers on retries.
   - **Connection Failover:** `psycopg_pool.ConnectionPool` with health checks + automatic retry on `OperationalError`/`InterfaceError`.
 
-## ERD
-![ERD](erd.png)
+## ERD & Schema
+![ERD](erd_.png)
+![ERD](Schema.png)
 
 ## Setup & Usage
 
